@@ -435,9 +435,20 @@ export function gameLoop(passDiff, options = {}) {
 
   let diff = passDiff;
   const thisUpdate = Date.now();
-  const realDiff = diff === undefined
+  let realDiff = diff === undefined
     ? Math.clamp(thisUpdate - player.lastUpdate, 1, 8.64e7)
     : diff;
+  //kisekisu
+  if (window.isPayout && typeof passDiff === "number") {
+    // payout chunk from routine completion in ms
+    realDiff = passDiff;
+    diff = diff ?? passDiff;
+  } else {
+    // block afk
+    realDiff = 0;
+    diff = 0;
+  }
+  //kisekisu
   if (!GameStorage.ignoreBackupTimer) player.backupTimer += realDiff;
 
   // For single ticks longer than a minute from the GameInterval loop, we assume that the device has gone to sleep or
@@ -893,6 +904,9 @@ function afterSimulation(seconds, playerBefore) {
 }
 
 export function simulateTime(seconds, real, fast) {
+  //kisekisu
+  if (!window.isPayout) return;
+  //kisekisu
   // The game is simulated at a base 50ms update rate, with a maximum tick count based on the values of real and fast
   // - Calling with real === true will always simulate at full accuracy with no tick count reduction unless it would
   //   otherwise simulate with more ticks than offline progress would allow

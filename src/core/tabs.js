@@ -197,6 +197,7 @@ export const Tabs = (function() {
     },
     oldUI: [
       Tab.dimensions,
+      Tab.routines,
       Tab.options,
       Tab.statistics,
       Tab.achievements,
@@ -216,6 +217,7 @@ export const Tabs = (function() {
       Tab.eternity,
       Tab.reality,
       Tab.celestials,
+      Tab.routines,
       Tab.achievements,
       Tab.statistics,
       Tab.options,

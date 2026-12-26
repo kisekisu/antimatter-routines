@@ -39,7 +39,7 @@ export default {
       if (this.nothingHappened || !this.somethingHappened) {
         return `While you were away for ${timeDisplay}... Nothing happened.`;
       }
-      return `While you were away for ${timeDisplay}: `;
+      return ` You gained ${timeDisplay}'s worth of currency: `;
     },
   },
   mounted() {

@@ -39,6 +39,27 @@ export const tabs = [
       },
     ]
   },
+  //kisekisu
+    {
+    key: "routines",
+    name: "Routines",
+    hideAt: 1.5,
+    id: 11,
+    hidable: false,
+    condition: () => true,
+    subtabs: [
+      {
+        key: "routines",
+        name: "Routines",
+        symbol: "<i class='fas fa-check-circle'></i>",
+        component: "RoutinesTab",
+        condition: () => true,
+        id: 0,
+        hidable: false,
+      },
+    ],
+  },
+  //kisekisu
   {
     key: "options",
     name: "Options",

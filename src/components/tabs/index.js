@@ -1,4 +1,7 @@
 // Temporarily aggregate tab components here until GameUI is migrated to SFC
+//kisekisu
+import RoutinesTab from "./routines/RoutinesTab.vue";
+//kisekisu
 import AlchemyTab from "./alchemy/AlchemyTab";
 import AntimatterDimensionsTab from "./antimatter-dimensions/AntimatterDimensionsTab";
 import AutobuyersTab from "./autobuyers/AutobuyersTab";
@@ -43,6 +46,7 @@ import TimeStudiesTab from "./time-studies/TimeStudiesTab";
 import VTab from "./celestial-v/VTab";
 
 const TabComponents = {
+  RoutinesTab,
   AntimatterDimensionsTab,
   InfinityDimensionsTab,
   TimeDimensionsTab,
