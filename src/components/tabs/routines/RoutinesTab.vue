@@ -244,7 +244,7 @@ export default {
       <input
         v-model.number="newMinutes"
         type="number"
-        step="5"
+        step="1"
         min="1"
         placeholder="Minutes"
         class="c-routine-input c-routine-input--sm"
